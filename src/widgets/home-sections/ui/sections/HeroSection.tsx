@@ -119,13 +119,13 @@ export function HeroSection() {
           <div className="relative mx-auto aspect-square w-full overflow-hidden rounded-[1.6rem] border border-(--border-soft) bg-(--surface-1) shadow-lg">
             <picture className="h-full w-full">
               <img
-                src="/profile-photo.png"
+                src="/profile-photo-640.webp"
                 alt={content.hero.avatarLabel}
                 loading="eager"
                 fetchPriority="high"
                 decoding="async"
-                width={1024}
-                height={1024}
+                width={640}
+                height={640}
                 sizes="(min-width: 768px) 320px, 288px"
                 className="block h-full w-full object-cover object-center"
               />
