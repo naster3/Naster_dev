@@ -2,6 +2,25 @@ import type { ProjectItem } from './types'
 
 export const homeProjectsEn: ProjectItem[] = [
   {
+    tag: 'Full Stack',
+    title: 'Naster Shoes · E-commerce',
+    demoLabel: 'Try the demo',
+    coverImage: '/naster-shoes-demo.jpg',
+    problem: 'Connect the catalog, cart, and orders in one shopping flow.',
+    role: 'Integrated the React frontend with the REST API for browsing products, managing the cart, and creating orders.',
+    solution:
+      'Built with FastAPI and Sanity. The public demo runs separately from the backend and uses sample data.',
+    stack: ['React', 'TypeScript', 'Python', 'FastAPI', 'REST API'],
+    result:
+      'Visitors can filter the catalog, adjust quantities, and simulate an order without signing up or paying.',
+    metric: 'The demo includes 6 sample products across 3 categories.',
+    links: {
+      demo: 'https://naster-shoes-demo.vercel.app/',
+      repo: 'https://github.com/naster3/e-commerce',
+      docs: 'https://github.com/naster3/e-commerce#readme',
+    },
+  },
+  {
     tag: 'Productivity',
     title: 'FocusTube Blocker',
     demoLabel: 'Extension',

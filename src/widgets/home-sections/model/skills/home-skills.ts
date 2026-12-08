@@ -36,7 +36,7 @@ export const skillsByLocale: Record<Locale, SkillsContent> = {
         ],
         icon: ShieldCheck,
         key: 'backend',
-        stackLine: 'Python, Django/Flask, SQLAlchemy, Django ORM, pytest',
+        stackLine: 'Python, FastAPI, SQLAlchemy, pytest',
         title: 'Backend',
       },
       {

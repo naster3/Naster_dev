@@ -111,7 +111,7 @@ export const homeContentEn: HomeContent = {
   hero: {
     avatarLabel: 'Avatar',
     avatarValue: 'Profile photo',
-    availability: 'Available remote - GMT-4',
+    availability: 'Availability by arrangement',
     ctaCv: 'View Resume',
     ctaGithub: 'GitHub',
     eyebrow: 'Backend / Full-stack',
@@ -119,10 +119,10 @@ export const homeContentEn: HomeContent = {
     subtitle:
       'I specialize in systems, APIs and data pipelines. I am looking for backend or full-stack roles in product-driven teams.',
     typewriterName: 'Manuel Adolfo Deño de los Santos',
-    title: 'Software Engineer (Python/React)',
+    title: 'Full Stack Developer · React, Python/FastAPI and SQL',
   },
   heroSkills: [
-    { key: 'backend', label: 'Backend: Flask + SQLAlchemy' },
+    { key: 'backend', label: 'Backend: FastAPI + SQLAlchemy' },
     { key: 'data', label: 'Data: SQL + ETL + Postgres' },
     { key: 'infra', label: 'Infra: Docker + CI/CD' },
     { key: 'front', label: 'Front: React + Tailwind' },
@@ -135,8 +135,8 @@ export const homeContentEn: HomeContent = {
     },
     {
       key: 'schedule',
-      title: 'Working hours',
-      description: 'Mon-Fri, 9:00 AM - 6:00 PM (GMT-4).',
+      title: 'Availability',
+      description: 'Availability by arrangement (GMT-4).',
     },
     {
       key: 'focus',

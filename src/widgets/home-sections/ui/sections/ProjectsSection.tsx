@@ -52,6 +52,11 @@ const coverImageMetadata: Record<
       '/FocusTube_Blocker_portfolio_cover_iconsDecor-640.webp 640w, /FocusTube_Blocker_portfolio_cover_iconsDecor-960.webp 960w',
     width: 1600,
   },
+  '/naster-shoes-demo.jpg': {
+    height: 750,
+    sizes: '(min-width: 768px) 493px, 92vw',
+    width: 1260,
+  },
   '/ecommer.png': {
     height: 886,
     sizes: '(min-width: 768px) 493px, 92vw',

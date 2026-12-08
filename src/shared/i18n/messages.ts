@@ -51,7 +51,7 @@ export const i18nMessages: Record<Locale, I18nMessages> = {
       },
       home: {
         description: 'Portafolio personal: backend, APIs, data pipelines y frontend con React.',
-        title: 'Naster Dev | Ingeniero de software Full stack',
+        title: 'Naster Dev | Desarrollador Full Stack · React, Python/FastAPI y SQL',
       },
       notFound: {
         description: 'La ruta solicitada no existe en este portafolio.',
@@ -92,7 +92,7 @@ export const i18nMessages: Record<Locale, I18nMessages> = {
       },
       home: {
         description: 'Personal portfolio: backend, APIs, data pipelines and React frontend.',
-        title: 'Naster Dev | Software Engineer Full Stack',
+        title: 'Naster Dev | Full Stack Developer · React, Python/FastAPI and SQL',
       },
       notFound: {
         description: 'The requested route does not exist on this portfolio.',

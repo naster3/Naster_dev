@@ -5,7 +5,7 @@ test.describe('home page', () => {
     await page.goto('/')
 
     const heroHeading = page.getByRole('heading', {
-      name: /Ingeniero de software|Software Engineer/i,
+      name: /Desarrollador Full Stack|Full Stack Developer/i,
     })
     await expect(heroHeading).toBeVisible()
 
